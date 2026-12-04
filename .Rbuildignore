@@ -12,3 +12,7 @@
 ^.*\.Rproj$
 ^\.github$
 ^README\.md$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
+^index\.md$

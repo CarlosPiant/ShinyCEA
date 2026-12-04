@@ -12,7 +12,7 @@ Description: An R package with a Shiny application designed for teaching and
     automated report generation. Users can plug in custom models with minimal
     code via the new_cea_model() interface.
 License: MIT + file LICENSE
-URL: https://github.com/CarlosPiant/ShinyCEA
+URL: https://carlospiant.github.io/ShinyCEA/, https://github.com/CarlosPiant/ShinyCEA
 BugReports: https://github.com/CarlosPiant/ShinyCEA/issues
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)

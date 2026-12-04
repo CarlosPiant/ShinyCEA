@@ -26,3 +26,6 @@ CLAUDE.md
 # Build artifacts
 Rplots.pdf
 vignettes/*.html
+
+# pkgdown site (built by GitHub Actions)
+docs/

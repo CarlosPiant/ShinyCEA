@@ -1,0 +1,182 @@
+# pkgdown site: https://carlospiant.github.io/ShinyCEA/
+# The home page (index.md) is the user guide, generated from
+# vignettes/user-guide.Rmd by scripts/R/build_pkgdown_index.R.
+url: https://carlospiant.github.io/ShinyCEA/
+
+template:
+  bootstrap: 5
+  bslib:
+    primary: "#18213d"      # navy of the app theme (inst/www/shinycea.css)
+    base_font: {google: "Barlow"}
+    heading_font: {google: "Barlow Semi Condensed"}
+    code_font: {google: "JetBrains Mono"}
+
+home:
+  title: "ShinyCEA: Cost-Effectiveness Analysis in a Shiny App"
+  sidebar:
+    structure: [links, license, community, authors, dev]
+
+navbar:
+  structure:
+    left: [intro, articles, reference, news]
+    right: [search, github]
+  components:
+    intro:
+      text: User guide
+      href: articles/user-guide.html
+    articles:
+      text: Articles
+      menu:
+        - text: Getting started
+        - text: "User guide: the app, step by step"
+          href: articles/user-guide.html
+        - text: Creating custom CEA models
+          href: articles/custom-models.html
+        - text: Parameter management and PSA distributions
+          href: articles/parameter-management.html
+        - text: -------
+        - text: Analyses
+        - text: Deterministic cost-effectiveness analysis
+          href: articles/deterministic-cea.html
+        - text: Probabilistic sensitivity analysis
+          href: articles/probabilistic-sensitivity.html
+        - text: CEAC, CEAF and expected loss curves
+          href: articles/acceptability-expected-loss.html
+        - text: Value of information
+          href: articles/value-of-information.html
+        - text: Scenario and subgroup analysis
+          href: articles/scenario-subgroup.html
+        - text: Weighted comparators
+          href: articles/weighted-comparators.html
+        - text: Budget impact analysis
+          href: articles/budget-impact.html
+        - text: Modern budget impact analysis
+          href: articles/budget-impact-modern.html
+        - text: Distributional CEA and equity
+          href: articles/distributional-cea.html
+        - text: Microsimulation models
+          href: articles/microsimulation.html
+        - text: -------
+        - text: Quality and reporting
+        - text: Model validation, QA and auditing
+          href: articles/model-validation.html
+        - text: Automated report generation
+          href: articles/report-generation.html
+
+articles:
+  - title: Getting started
+    navbar: ~
+    contents:
+      - user-guide
+      - custom-models
+      - parameter-management
+  - title: Analyses
+    contents:
+      - deterministic-cea
+      - probabilistic-sensitivity
+      - acceptability-expected-loss
+      - value-of-information
+      - scenario-subgroup
+      - weighted-comparators
+      - budget-impact
+      - budget-impact-modern
+      - distributional-cea
+      - microsimulation
+  - title: Quality and reporting
+    contents:
+      - model-validation
+      - report-generation
+
+reference:
+  - title: Run the app
+    contents:
+      - run_cea_app
+  - title: Define a model
+    contents:
+      - new_cea_model
+      - validate_cea_model
+      - cea_param
+      - define_param
+      - cea_study
+      - cheers_checklist
+      - starts_with("cea_sick_sicker")
+      - cea_pf_prog_death
+      - cea_partitioned_survival
+      - cea_microsim
+  - title: Parameters
+    contents:
+      - sanitize_params
+      - read_param_csv
+      - validate_param_table
+      - sample_param_row
+      - sample_psa
+      - add_correlation
+      - starts_with("derive_")
+  - title: Analyses
+    contents:
+      - run_deterministic
+      - run_psa
+      - frontier_analysis
+      - build_tornado_data
+      - twoway_dsa
+      - threshold_analysis
+      - compute_ceac
+      - compute_ceaf
+      - compute_evpi
+      - compute_evppi
+      - compute_expected_loss
+      - build_psa_summary
+      - cea_metamodel
+      - predict.cea_metamodel
+      - run_scenarios
+      - summarize_scenarios
+      - run_subgroups
+      - run_weighted_analysis
+      - run_distributional_cea
+      - calculate_concentration_index
+      - calculate_equity_weighted_nmb
+      - equity_frontier
+      - cea_survival_data
+      - cea_trace_data
+      - cea_discount_weights
+      - cea_discounted_sum
+      - safe_simulate
+  - title: Budget impact
+    contents:
+      - run_bia
+      - run_bia_modern
+      - linear_uptake
+      - define_population
+      - define_market_shares
+      - define_uptake_curve
+      - define_cost_components
+      - scenario_bia
+  - title: Plots and palettes
+    contents:
+      - starts_with("plot_")
+      - cea_palette
+      - cea_palette_custom
+      - scale_color_cea
+      - scale_fill_cea
+      - theme_cea
+  - title: Validation
+    contents:
+      - starts_with("check_")
+      - validate_params_and_model
+      - validate_model_outputs
+      - generate_validation_report
+      - darth_reference
+  - title: Reports and tables
+    contents:
+      - generate_cea_report
+      - render_hta_report
+      - starts_with("create_")
+      - starts_with("collect_")
+      - starts_with("table_")
+      - cea_table
+  - title: internal
+    contents:
+      - cea_app_ui
+      - cea_app_server
+      - cea_analysis_code
+      - ShinyCEA-package
