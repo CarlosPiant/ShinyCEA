@@ -1,0 +1,23 @@
+pandoc: 3.8.3
+pkgdown: 2.2.1
+pkgdown_sha: ~
+articles:
+  acceptability-expected-loss: acceptability-expected-loss.html
+  budget-impact-modern: budget-impact-modern.html
+  budget-impact: budget-impact.html
+  custom-models: custom-models.html
+  deterministic-cea: deterministic-cea.html
+  distributional-cea: distributional-cea.html
+  microsimulation: microsimulation.html
+  model-validation: model-validation.html
+  parameter-management: parameter-management.html
+  probabilistic-sensitivity: probabilistic-sensitivity.html
+  report-generation: report-generation.html
+  scenario-subgroup: scenario-subgroup.html
+  user-guide: user-guide.html
+  value-of-information: value-of-information.html
+  weighted-comparators: weighted-comparators.html
+last_built: 2026-12-04T20:09Z
+urls:
+  reference: https://carlospiant.github.io/ShinyCEA/reference
+  article: https://carlospiant.github.io/ShinyCEA/articles
