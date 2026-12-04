@@ -361,9 +361,9 @@ for (n in c(200, 500, 1000, 2000)) {
   elapsed <- (proc.time() - t0)[3]
   cat(sprintf("N = %5d: %.3f seconds\n", n, elapsed))
 }
-#> N =   200: 0.010 seconds
-#> N =   500: 0.012 seconds
-#> N =  1000: 0.023 seconds
+#> N =   200: 0.011 seconds
+#> N =   500: 0.013 seconds
+#> N =  1000: 0.024 seconds
 #> N =  2000: 0.028 seconds
 ```
 
